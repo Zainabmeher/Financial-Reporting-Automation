@@ -1,0 +1,18 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local financial data
+Input/*.csv
+Output/*.csv
+
+# Logs and processing history
+Logs/*.log
+Logs/processed_files.json
+
+# Environment files
+.env
