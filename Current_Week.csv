@@ -1,0 +1,64 @@
+Week,Date,Type,Category,Region,Amount,Description
+4,2024-01-22,Revenue,Product Sales,West,7310.6,Product Sales - Jan 22
+4,2024-01-22,Revenue,Service Revenue,South,4742.23,Service Revenue - Jan 22
+4,2024-01-22,Revenue,Consulting,South,3617.12,Consulting - Jan 22
+4,2024-01-22,Revenue,Subscription,North,3147.66,Subscription - Jan 22
+4,2024-01-22,Expense,Salaries,South,3883.29,Salaries - Jan 22
+4,2024-01-22,Expense,Marketing,West,1945.21,Marketing - Jan 22
+4,2024-01-22,Expense,Operations,East,1388.63,Operations - Jan 22
+4,2024-01-22,Expense,Technology,West,1103.23,Technology - Jan 22
+4,2024-01-22,Expense,Rent,West,752.86,Rent - Jan 22
+4,2024-01-23,Revenue,Product Sales,West,8139.83,Product Sales - Jan 23
+4,2024-01-23,Revenue,Service Revenue,East,4378.02,Service Revenue - Jan 23
+4,2024-01-23,Revenue,Consulting,North,3243.98,Consulting - Jan 23
+4,2024-01-23,Revenue,Subscription,South,2891.97,Subscription - Jan 23
+4,2024-01-23,Expense,Salaries,East,3975.73,Salaries - Jan 23
+4,2024-01-23,Expense,Marketing,West,2346.79,Marketing - Jan 23
+4,2024-01-23,Expense,Operations,West,1489.88,Operations - Jan 23
+4,2024-01-23,Expense,Technology,East,1210.33,Technology - Jan 23
+4,2024-01-23,Expense,Rent,East,704.79,Rent - Jan 23
+4,2024-01-24,Revenue,Product Sales,South,6239.55,Product Sales - Jan 24
+4,2024-01-24,Revenue,Service Revenue,North,4526.5,Service Revenue - Jan 24
+4,2024-01-24,Revenue,Consulting,South,3931.41,Consulting - Jan 24
+4,2024-01-24,Revenue,Subscription,North,3018.71,Subscription - Jan 24
+4,2024-01-24,Expense,Salaries,North,4005.68,Salaries - Jan 24
+4,2024-01-24,Expense,Marketing,North,2118.15,Marketing - Jan 24
+4,2024-01-24,Expense,Operations,West,1442.64,Operations - Jan 24
+4,2024-01-24,Expense,Technology,West,1070.37,Technology - Jan 24
+4,2024-01-24,Expense,Rent,North,682.85,Rent - Jan 24
+4,2024-01-25,Revenue,Product Sales,West,7178.63,Product Sales - Jan 25
+4,2024-01-25,Revenue,Service Revenue,West,5081.53,Service Revenue - Jan 25
+4,2024-01-25,Revenue,Consulting,South,3817.9,Consulting - Jan 25
+4,2024-01-25,Revenue,Subscription,East,2640.91,Subscription - Jan 25
+4,2024-01-25,Expense,Salaries,West,3993.13,Salaries - Jan 25
+4,2024-01-25,Expense,Marketing,South,1934.74,Marketing - Jan 25
+4,2024-01-25,Expense,Operations,South,1311.94,Operations - Jan 25
+4,2024-01-25,Expense,Technology,East,1037.88,Technology - Jan 25
+4,2024-01-25,Expense,Rent,South,782.79,Rent - Jan 25
+4,2024-01-26,Revenue,Product Sales,North,7087.52,Product Sales - Jan 26
+4,2024-01-26,Revenue,Service Revenue,South,5395.05,Service Revenue - Jan 26
+4,2024-01-26,Revenue,Consulting,North,3543.01,Consulting - Jan 26
+4,2024-01-26,Revenue,Subscription,North,2826.86,Subscription - Jan 26
+4,2024-01-26,Expense,Salaries,North,4198.72,Salaries - Jan 26
+4,2024-01-26,Expense,Marketing,South,2335.35,Marketing - Jan 26
+4,2024-01-26,Expense,Operations,West,1298.66,Operations - Jan 26
+4,2024-01-26,Expense,Technology,East,1032.07,Technology - Jan 26
+4,2024-01-26,Expense,Rent,East,714.73,Rent - Jan 26
+4,2024-01-27,Revenue,Product Sales,North,7227.24,Product Sales - Jan 27
+4,2024-01-27,Revenue,Service Revenue,North,4494.4,Service Revenue - Jan 27
+4,2024-01-27,Revenue,Consulting,West,4047.03,Consulting - Jan 27
+4,2024-01-27,Revenue,Subscription,South,2451.3,Subscription - Jan 27
+4,2024-01-27,Expense,Salaries,West,4402.63,Salaries - Jan 27
+4,2024-01-27,Expense,Marketing,West,2175.2,Marketing - Jan 27
+4,2024-01-27,Expense,Operations,South,1449.53,Operations - Jan 27
+4,2024-01-27,Expense,Technology,North,1133.31,Technology - Jan 27
+4,2024-01-27,Expense,Rent,East,760.09,Rent - Jan 27
+4,2024-01-28,Revenue,Product Sales,West,6898.79,Product Sales - Jan 28
+4,2024-01-28,Revenue,Service Revenue,North,5227.23,Service Revenue - Jan 28
+4,2024-01-28,Revenue,Consulting,East,3245.49,Consulting - Jan 28
+4,2024-01-28,Revenue,Subscription,North,2612.5,Subscription - Jan 28
+4,2024-01-28,Expense,Salaries,South,3872.76,Salaries - Jan 28
+4,2024-01-28,Expense,Marketing,East,2193.54,Marketing - Jan 28
+4,2024-01-28,Expense,Operations,East,1306.05,Operations - Jan 28
+4,2024-01-28,Expense,Technology,West,1116.66,Technology - Jan 28
+4,2024-01-28,Expense,Rent,South,646.18,Rent - Jan 28
