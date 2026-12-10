@@ -1,7 +1,8 @@
 # Financial-Reporting-Automation
 Automated weekly financial reporting pipeline using Python, Pandas, Watchdog and Power BI.
 Automated Financial Reporting Pipeline using Python & Power BI 
-Overview
+
+OVERVIEW 
 
 A Python-based financial reporting automation project that streamlines the processing of weekly financial CSV reports and integrates the processed data with Power BI for business intelligence and visualization.
 
@@ -9,7 +10,7 @@ The system monitors an input folder for new CSV files, performs data validation 
 
 Power BI connects to a fixed output file (Current_Week.csv), allowing the dashboard to display the latest processed week's data without changing the data source path.
 
-Business Problem
+BUSINESS PROBLEM 
 
 Weekly financial reporting often involves repetitive manual activities, including importing CSV files, validating data, cleaning records, maintaining reporting files, and updating dashboards.
 
@@ -17,7 +18,7 @@ These activities can be time-consuming and increase the possibility of human err
 
 This project addresses these challenges by implementing an automated data-processing workflow that reduces repetitive manual work and improves the consistency and reliability of weekly reporting.
 
-Objectives
+OBJECTIVES
 
 Automate the processing of incoming weekly financial reports.
 
@@ -27,71 +28,66 @@ Prevent duplicate file processing.
 
 Implement error handling and activity logging.
 
+TECH & TOOLS USED
 
-Technologies & Tools
-
-Technology
-
-Purpose
-
-Python
+-Python
 
 Automation and processing logic
 
-Pandas
+-Pandas
 
 Data cleaning and validation
 
-Watchdog
+-Watchdog
 
 Real-time folder monitoring
 
-Hashlib (SHA-256)
+-Hashlib (SHA-256)
 
 Duplicate file detection
 
-JSON
+-JSON
 
 Processed-file tracking
 
-Logging
+-Logging
 
 Activity and error monitoring
 
-Power BI
+-Power BI
 
 Financial reporting and visualization
 
-JupyterLab
+-JupyterLab
 
 Development and testing
 
-Windows Task Scheduler
+-Windows Task Scheduler
 
 Automatic script startup
 
-Workflow
+WORKFLOW
 
-A new weekly CSV file is placed in the Input folder.
+-A new weekly CSV file is placed in the Input folder.
 
-Watchdog detects the newly created file.
+-Watchdog detects the newly created file.
 
-Python reads the CSV and validates the required columns.
+-Python reads the CSV and validates the required columns.
 
-Data types are converted and text fields are cleaned.
+-Data types are converted and text fields are cleaned.
 
-Missing values, invalid values, duplicate records, and inconsistent week numbers are checked.
+-Missing values, invalid values, duplicate records, and inconsistent week numbers are checked.
 
-Previously processed files are identified using SHA-256 hashing.
+-Previously processed files are identified using SHA-256 hashing.
 
-Successful processing generates a historical weekly output and updates Current_Week.csv.
+-Successful processing generates a historical weekly output and updates Current_Week.csv.
 
-Processing activities and errors are recorded in log files.
+-Processing activities and errors are recorded in log files.
 
-Power BI retrieves the latest data when the report is refreshed.
+-Power BI retrieves the latest data when the report is refreshed.
 
 
-Key Features
+KEY FEATURES
 
 1. Automated File Monitoring
 
@@ -124,11 +120,12 @@ Connects the reporting dashboard to the fixed output file, allowing the latest p
 8. Automatic Script Startup
    Uses Windows Task Scheduler to launch the Python automation when the user logs into Windows.
 
-   Power BI Dashboard
+POWER BI DASHBOARD
 
 The Power BI dashboard presents the processed financial data through visualizations and key financial metrics.
 
 Dashboard Preview 
+
 1. Clone the repository
 
 git clone YOUR_REPOSITORY_URL
@@ -157,31 +154,31 @@ Open the Power BI Desktop report and select Refresh to load the latest processed
 
 Note: Python file processing is automated, while Power BI Desktop refresh is performed manually.
 
-Project Outcomes
+PROJECT OUTCOMES 
 
-Successfully developed and tested a weekly financial reporting pipeline that:
+-Successfully developed and tested a weekly financial reporting pipeline that:
 
-Automates CSV file detection and processing.
+-Automates CSV file detection and processing.
 
-Performs data validation and cleaning.
+-Performs data validation and cleaning.
 
-Prevents duplicate file processing.
+-Prevents duplicate file processing.
 
-Handles invalid files without replacing valid reporting outputs.
+-Handles invalid files without replacing valid reporting outputs.
 
-Maintains processing logs and file history.
+-Maintains processing logs and file history.
 
-Generates consistent weekly output files.
+-Generates consistent weekly output files.
 
-Integrates Python-based processing with Power BI reporting.
+-Integrates Python-based processing with Power BI reporting.
 
-Future Enhancements
+FUTURE ENHANCEMENTS
 
-Automated Power BI dataset refresh.
+-Automated Power BI dataset refresh.
 
-Email notifications for processing failures.
+-Email notifications for processing failures.
 
-Additional reporting and monitoring capabilities.
+-Additional reporting and monitoring capabilities.
 
 Project Domain: Data Analytics | Business Intelligence | Process Automation
 
